@@ -102,7 +102,6 @@ language = "Python"
 print(f"I am learning {language}!")
 
 countries = ["USA", "Canada", "Mexico", "Brazil", "Argentina"]
-
 print(countries[0:3])
 countries.append("Chile")
 print(f" Total countries: {len(countries)}")

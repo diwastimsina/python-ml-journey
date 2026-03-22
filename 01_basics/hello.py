@@ -7,8 +7,7 @@ print("Welcome to your Python ML/AI journey!")
 
 # Variables and data types
 name = "Diwas"          # string
-age = 25                # integer
-gpa = 3.9               # float
+age = 31                # integer
 is_learning = True      # boolean
 
 print(f"\nName: {name}")
